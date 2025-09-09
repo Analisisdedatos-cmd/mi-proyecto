@@ -1,0 +1,6 @@
+Notas rápidas del Demo Pack:
+
+- Todos los archivos están en la carpeta /demos/interview_demo_pack/
+- Los datos usados en el dashboard son ficticios, solo para mostrar estructura.
+- Este demo está pensado como muestra de entregables para entrevistas.
+- Documentación detallada en README.md
